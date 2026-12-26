@@ -25,12 +25,16 @@ juce_add_binary_data(PawlAssets SOURCES
     assets/fonts/JetBrainsMono-Regular.ttf)
 set_target_properties(PawlAssets PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
+set(S87_FORMATS VST3)
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    list(APPEND S87_FORMATS Standalone)   # the app the Linux installer adds to the menu
+endif()
 juce_add_plugin(Pawltec
     ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/pawltec-512.png" ICON_SMALL "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/pawltec-256.png"
     COMPANY_NAME "Studio 87"
     PLUGIN_MANUFACTURER_CODE Stu8
     PLUGIN_CODE Pawl
-    FORMATS VST3
+    FORMATS ${S87_FORMATS}
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
