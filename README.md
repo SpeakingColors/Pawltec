@@ -8,7 +8,7 @@ A free, open source, cat-themed tube-style program equalizer (VST3) by Studio 87
 <p align="center"><sub>The real plugin window, rendered by the compiled editor (not the mockup).</sub></p>
 
 ## Status
-Test build (pre-release). The plugin is built for Windows, macOS and Linux by CI, and the DSP core has automatic tests. Not yet checked: the installers on real machines, the plugin in real DAWs, and the sound by ear. The filter shapes are our own model, not measured from hardware. See [ROADMAP.md](ROADMAP.md).
+The plugin is built for Windows, macOS and Linux by CI, and the DSP core has automatic tests. Not yet checked: the installers on real machines, the plugin in real DAWs, and the sound by ear. The filter shapes are our own model, not measured from hardware. See [ROADMAP.md](ROADMAP.md).
 
 ## Download
 Get the zip from the [Releases page](https://github.com/SpeakingColors/pawltec/releases): installers for Windows (.exe) and macOS (.pkg), a Linux Flatpak extension and a plain .vst3 tarball, the PDF manual, INSTALL.txt, LICENSE and SHA256SUMS. Everything works offline.

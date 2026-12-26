@@ -1,3 +1,4 @@
+#include "BrandHead.h"
 #include "WoodData.h"
 #include "PluginEditor.h"
 #include "Widgets.h"
@@ -32,10 +33,9 @@ Image makeWood (uint32_t, bool edgeRight)
     return edgeRight ? imgL : imgR;
 }
 
-std::unique_ptr<Drawable> makeLogo()
+std::unique_ptr<Drawable> makeLogo()      // the Studio 87 cat head of this product (BrandHead.h)
 {
-    static const char* svg = R"(<svg xmlns="http://www.w3.org/2000/svg" viewBox="-232 -22 464 440"><path d="M-210 0 L-81 74 Q0 40 81 74 L210 0 L208 185 C200 300 105 365 0 395 C-105 365 -200 300 -208 185 Z" fill="#0E0D0C" stroke="#F4EFE6" stroke-width="12" stroke-linejoin="round"/><path d="M153 164 C105 153 50 193 33 243 C88 255 144 223 153 164 Z" fill="#F4EFE6"/><path d="M-153 164 C-105 153 -50 193 -33 243 C-88 255 -144 223 -153 164 Z" fill="#F4EFE6"/></svg>)";
-    if (auto xml = XmlDocument::parse (svg)) return Drawable::createFromSVG (*xml);
+    if (auto xml = XmlDocument::parse (String::fromUTF8 (kBrandHead))) return Drawable::createFromSVG (*xml);
     return {};
 }
 
@@ -139,7 +139,7 @@ public:
         // header
         g.setColour (t.plate2); g.fillRect (rc (hdr));
         g.setColour (t.line); g.fillRect (hdr.x, hdr.h - 1.0f, hdr.w, 1.0f);
-        if (logo) logo->drawWithin (g, rc (layout::logo), RectanglePlacement::centred, 1.0f);
+        if (logo) logo->drawWithin (g, rc (layout::logo).expanded (2.5f), RectanglePlacement::centred, 1.0f);
         {   // name: Paw + pink l + tec, italic extra bold
             const auto f = theme::font (theme::FontKind::brand, 26.0f);
             const float k = 0.5f;

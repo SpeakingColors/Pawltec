@@ -1,13 +1,9 @@
-**New in 0.1.2:** on Linux there is now one file to double click, `linux/Pawltec-Setup`. It installs the plugin, the app and the manual, also for DAWs from Flathub, without a password. No sound changes.
+Free and open source tube style program equalizer, by Studio 87 (VST3 and standalone app).
 
-**Test build (pre-release), 0.1.1: adds a 0 dBFS safety limiter (host parameter, on by default, untouched below 0 dBFS) and cuts tube aliasing from -53.6 to -72.5 dB. Latency is now 72 samples.**
+**New in v0.1.3**
+- Walnut wood and the newer Studio 87 cat head, no footer strip
+- Linux: one file to double click, `linux/Pawltec-Setup`, also for DAWs installed as a Flatpak
 
-**Test build (pre-release).** Pawltec is a free, open source tube-style program equalizer (VST3) by Studio 87: low boost and atten on a shared frequency, high boost with width, high atten, a tube stage and an Output level. It collects nothing and never uses the network.
+No sound changes; your presets and projects load as before.
 
-This zip holds the installers for Windows (.exe) and macOS (.pkg), Linux Flatpak extension and plain .vst3 tarball, the PDF manual, INSTALL.txt, LICENSE and SHA256SUMS. Everything works offline.
-
-**What is checked:** the DSP core has automatic tests (flat response, exact gains, constant latency, aliasing, level match, NaN safety), the plugin builds on Windows, macOS and Linux and passes the pluginval validator on Linux, and the window is rendered by the real compiled editor for the manual.
-
-**What is not checked yet:** the installers on real Windows and macOS machines, the Flatpak extension in a real Flatpak DAW, the plugin in real DAWs, and the sound by ear on real material. The filter shapes are our own model, not measured from hardware.
-
-**Why Windows or macOS may warn you:** the installers are not signed with a paid publisher certificate (it costs money every year and this project is free), so Windows SmartScreen and macOS Gatekeeper warn about any unsigned installer. On Windows choose "More info", then "Run anyway". On macOS open System Settings, Privacy and Security, and choose "Open Anyway". You can compare the files with SHA256SUMS in the zip, and the source is on GitHub.
+One zip, everything works offline: Windows installer, macOS installer, Linux installer, the PDF manual and INSTALL.txt. The installers are not signed, so Windows and macOS warn once; INSTALL.txt shows the clicks.

@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 # The release workflow rewrites this version from the tag (sed), so menu, installer and release agree.
-project(Pawltec VERSION 0.1.2)
+project(Pawltec VERSION 0.1.3)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -26,6 +26,7 @@ juce_add_binary_data(PawlAssets SOURCES
 set_target_properties(PawlAssets PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 juce_add_plugin(Pawltec
+    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/pawltec-512.png" ICON_SMALL "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/pawltec-256.png"
     COMPANY_NAME "Studio 87"
     PLUGIN_MANUFACTURER_CODE Stu8
     PLUGIN_CODE Pawl
@@ -35,7 +36,7 @@ juce_add_plugin(Pawltec
     NEEDS_MIDI_OUTPUT FALSE
     VST3_CATEGORIES Fx EQ
     COPY_PLUGIN_AFTER_BUILD FALSE
-    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/assets/icon.png"
+
     PRODUCT_NAME "Pawltec")
 
 set(PAWL_SOURCES

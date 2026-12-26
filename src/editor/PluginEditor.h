@@ -16,7 +16,7 @@ public:
     void openDialogForTesting (const juce::String& name); // used by tools/snapshot.cpp
     void tickForTesting (int frames);                       // runs the display refresh without a timer
 
-    static constexpr int kW = 1200, kH = 588;
+    static constexpr int kW = 1200, kH = 562;
 
 private:
     PawltecProcessor& proc;

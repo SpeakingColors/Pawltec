@@ -2,7 +2,7 @@
 #pragma once
 namespace layout {
 struct Rc { float x, y, w, h; };
-constexpr int W = 1200, H = 588;
+constexpr int W = 1200, H = 562;      // the footer strip of the first mockups (26 px) is left out
 constexpr Rc cheekL = { 0.0f, 0.0f, 52.0f, 588.0f };
 constexpr Rc cheekR = { 1148.0f, 0.0f, 52.0f, 588.0f };
 constexpr Rc hdr = { 52.0f, 0.0f, 1096.0f, 46.0f };
